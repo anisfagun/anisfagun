@@ -16,13 +16,6 @@
 anis@growthseeded.com
 ```
 
-<div align="center">
-
-<br/>
-
-<img src="./assets/stats.svg" width="100%" alt="9+ years in B2B and SaaS marketing. +40% organic traffic in 6 months, +25% more leads and +30% content team productivity at REVE Chat." />
-
-</div>
 
 <br/>
 
