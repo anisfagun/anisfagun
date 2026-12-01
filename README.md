@@ -2,13 +2,23 @@
 
 <img src="./assets/hero.svg" width="100%" alt="Anisur Rahman Fagun. Marketing Lead, SaaS growth and product builder. Senior marketing professional with 9+ years in B2B and SaaS." />
 
-<br/>
-
-<a href="https://growthseeded.com"><img src="https://img.shields.io/badge/GrowthSeeded-growthseeded.com-0F2A22?style=for-the-badge&labelColor=127A55" alt="growthseeded.com" /></a>
-<a href="https://app.growthseeded.com/signup"><img src="https://img.shields.io/badge/Try_the_software-Start_free-0F2A22?style=for-the-badge&labelColor=E0A82E" alt="Start free" /></a>
-<img src="https://img.shields.io/badge/Based_in-Dhaka,_Bangladesh-0F2A22?style=for-the-badge&labelColor=173A2E" alt="Dhaka, Bangladesh" />
-
 <br/><br/>
+
+<a href="https://growthseeded.com"><img src="./assets/btn-try.svg" width="400" alt="Try GrowthSeeded, a simple follow-up tracker for LinkedIn" /></a>
+
+<a href="https://www.linkedin.com/in/anisfagun/"><img src="./assets/btn-linkedin.svg" width="400" alt="Connect with me on LinkedIn" /></a>
+
+<sub>Email me at the address below. Use the copy icon on the right to copy it.</sub>
+
+</div>
+
+```text
+anis@growthseeded.com
+```
+
+<div align="center">
+
+<br/>
 
 <img src="./assets/stats.svg" width="100%" alt="9+ years in B2B and SaaS marketing. +40% organic traffic in 6 months, +25% more leads and +30% content team productivity at REVE Chat." />
 
