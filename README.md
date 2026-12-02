@@ -24,7 +24,7 @@ anis@growthseeded.com
   <img src="./assets/h-about-light.svg" width="100%" alt="About me" />
 </picture>
 
-I'm a **Growth Marketing & Product Strategist** with 9+ years of experience across B2B and SaaS marketing, SEO, content strategy, demand generation, and go-to-market.
+I'm Anisur Rahman Fagun, a **Growth Marketing & Product Strategist** with 9+ years of experience across B2B and SaaS marketing, SEO, content strategy, demand generation, and go-to-market.
 
 I work across strategy and execution — from market research and product positioning to building marketing systems, leading teams, and driving business growth.
 
