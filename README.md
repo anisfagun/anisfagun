@@ -24,9 +24,13 @@ anis@growthseeded.com
   <img src="./assets/h-about-light.svg" width="100%" alt="About me" />
 </picture>
 
-I'm a Marketing Lead with 9+ years in B2B and SaaS. I own go-to-market: the ideal customer profile, positioning, SEO and AEO/GEO, paid media, content and the sales engine behind them. I hire and mentor the teams that run it, and I report to the board in numbers.
+I'm a **Growth Marketing & Product Strategist** with 9+ years of experience across B2B and SaaS marketing, SEO, content strategy, demand generation, and go-to-market.
 
-Today I lead marketing and sales operations for a software engineering firm. Outside work, I build software. **GrowthSeeded** is mine: I researched the market, wrote the positioning, designed the product, wrote every rule it runs on and shipped it, with Claude as my engineering partner.
+I work across strategy and execution — from market research and product positioning to building marketing systems, leading teams, and driving business growth.
+
+I'm also an **AI-assisted developer**. I use Claude and modern technologies to turn ideas into functional software, internal tools, and practical solutions. **GrowthSeeded** is my own product, which I researched, positioned, designed, and built with Claude as my engineering partner.
+
+I'm particularly interested in the intersection of AI, marketing, content, and product development.
 
 <br/>
 
