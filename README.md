@@ -26,7 +26,7 @@ anis@growthseeded.com
 
 I'm Anisur Rahman Fagun, a **Growth Marketing & Product Strategist** with 9+ years of experience across B2B and SaaS marketing, SEO, content strategy, demand generation, and go-to-market.
 
-I work across strategy and execution — from market research and product positioning to building marketing systems, leading teams, and driving business growth.
+I work across strategy and execution, from market research and product positioning to building marketing systems, leading teams, and driving business growth.
 
 I'm also an **AI-assisted developer**. I use Claude and modern technologies to turn ideas into functional software, internal tools, and practical solutions. **GrowthSeeded** is my own product, which I researched, positioned, designed, and built with Claude as my engineering partner.
 
